@@ -68,3 +68,9 @@ Canonical branch is `main`. Use the live build system at `5c8eb43` until the rul
 - **Changed:** the R1 web-app README with the Full Orbit `How to run` overlay and launch, test and build commands.
 - **Verified:** the bootstrap README failed the conformance gate. The replacement passed the same fence-aware check in both the executor and orchestrator sessions, and only the declared README changed.
 - **Next:** Task `matinee:4` runs a clean install, checks the product build and exercises the browser flow.
+
+## 2026-12-23 · Step 2 complete for the private build
+
+- **Changed:** Task `matinee:4` added the terminating Chromium acceptance script. The product, README and all four scoped task commits are present.
+- **Verified:** The executor confirmed the missing-script failure. Orchestrator independently reran the exact clean-install, type-check, six-test, production-build and Chromium gate. At a 390-pixel viewport, keyboard activation played all three captions, the invalid event replaced the preceding caption with an unavailable message, and keyboard reset returned to the start. Focus and live-region markup were verified in Chromium. Screen-reader speech was outside this run.
+- **Next:** Step 2.5 remains omitted under the event's optional-video rule. Record the separate Step 3 closing gates. The local application is runnable with `npm ci` then `npm run dev`.

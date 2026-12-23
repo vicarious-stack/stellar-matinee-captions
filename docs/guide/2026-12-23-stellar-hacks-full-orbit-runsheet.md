@@ -58,3 +58,7 @@ The owner delegated the design choice in response to the proposed design. The ar
 ## 2026-12-23 · Reconstructed architecture approved
 
 The corrected written spec passed independent review. The plan review verified all four task boundaries and the README gate, and required the clean-install Chromium keyboard checks now present in the plan. The manifest projected exactly from the reviewed tasks and validated. This supersedes the earlier paused architecture status. Step 2 can dispatch `matinee:1` from the committed plan.
+
+## 2026-12-23 · Private build green
+
+All four manifest tasks landed on `main`. Clean npm install, strict type-check, six tests, Vite production build, README schema and real headless Chromium keyboard/status-region verification passed. The app uses synthetic event fixtures. The project is ready for private local use. Testnet project evidence and contest filing remain separate closing gates.
