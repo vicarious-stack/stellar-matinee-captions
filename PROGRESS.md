@@ -8,3 +8,10 @@
 - **Next:** Restore the verified event pack and tollgate. Then recover the accepted Step 0 brief and stopped Step 1 bundle, verify both, and correct the actual Decisions entry before the six-task build.
 
 Canonical branch is `main`. Use the live build system at `5c8eb43` until the rulebook is deliberately refreshed.
+
+## 2026-12-23 · Step 0a complete by resource pack reuse
+
+- **Changed:** `docs/resources/2026-12-16-stellar-hacks-full-orbit/`, `docs/tollgate/2026-12-23-tollgate.md`, and this progress record.
+- **Verified:** 17 archive entries matched their extracted files before the provenance update. The organizer's live detail, rules and resources pages confirmed the critical event facts. Git, gh, repository access and Node/npm passed the current probes.
+- **Next:** Recover and verify the accepted Matinee brief and the stopped architect bundle. If recovery fails, prepare a clearly identified reconstruction from the stop evidence for explicit design approval.
+- **Open items:** Data already marked as a gap remains recorded in the pack. Step 2.5 is optional for Full Orbit and omitted. Public actions remain gated.
