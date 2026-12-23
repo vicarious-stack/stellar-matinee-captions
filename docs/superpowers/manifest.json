@@ -1,0 +1,141 @@
+{
+  "project": "stellar-matinee-captions",
+  "spec": "docs/superpowers/specs/2026-12-23-matinee-captions-design.md",
+  "subsystems": [
+    "matinee"
+  ],
+  "tasks": [
+    {
+      "id": "matinee:1",
+      "subsystem": "matinee",
+      "title": "Validate declared Stellar event fields",
+      "plan": "docs/superpowers/plans/2026-12-23-matinee-captions.md",
+      "depends_on": [],
+      "effort": "medium",
+      "files": {
+        "create": [
+          "package.json",
+          "package-lock.json",
+          ".gitignore",
+          "tsconfig.json",
+          "src/decoder.ts"
+        ],
+        "modify": [],
+        "test": [
+          "tests/decoder.test.ts"
+        ]
+      },
+      "provides": [
+        "decodeCaption(event: PickupEvent): CaptionResult"
+      ],
+      "requires": [],
+      "gate": {
+        "run": "npm.cmd run check",
+        "expect": "# pass 5"
+      },
+      "commit": "feat: decode declared Stellar caption fields",
+      "human_gate": false,
+      "allow_empty": false,
+      "status": "pending"
+    },
+    {
+      "id": "matinee:2",
+      "subsystem": "matinee",
+      "title": "Play the museum captions with keyboard controls",
+      "plan": "docs/superpowers/plans/2026-12-23-matinee-captions.md",
+      "depends_on": [
+        "matinee:1"
+      ],
+      "effort": "medium",
+      "files": {
+        "create": [
+          "src/sample.ts",
+          "index.html",
+          "src/style.css",
+          "src/main.ts"
+        ],
+        "modify": [],
+        "test": [
+          "tests/sample.test.ts"
+        ]
+      },
+      "provides": [
+        "captionAt(index: number): string",
+        "local browser caption demo at /"
+      ],
+      "requires": [
+        "decodeCaption(event: PickupEvent): CaptionResult"
+      ],
+      "gate": {
+        "run": "npm.cmd run check && npm.cmd run build",
+        "expect": "built in"
+      },
+      "commit": "feat: play the accessible museum caption sequence",
+      "human_gate": false,
+      "allow_empty": false,
+      "status": "pending"
+    },
+    {
+      "id": "matinee:3",
+      "subsystem": "matinee",
+      "title": "Document the judge path",
+      "plan": "docs/superpowers/plans/2026-12-23-matinee-captions.md",
+      "depends_on": [
+        "matinee:2"
+      ],
+      "effort": "medium",
+      "files": {
+        "create": [],
+        "modify": [
+          "README.md"
+        ],
+        "test": []
+      },
+      "provides": [
+        "R1-web-app v1 + event-overlay README"
+      ],
+      "requires": [
+        "local browser caption demo at /"
+      ],
+      "gate": {
+        "run": "node -e \"const a=require('node:fs').readFileSync('README.md','utf8').split(/\\r?\\n/);const mark=String.fromCharCode(96).repeat(3);let fence='';const h=[];for(const l of a){const t=l.trimStart();const m=t.startsWith(mark)?mark:t.startsWith('~~~')?'~~~':'';if(m){if(!fence)fence=m;else if(fence===m)fence='';continue;}if(!fence&&/^#{1,2} /.test(l))h.push(l);}const w=['# Matinee Captions','## Demo','## What it does','## Quickstart','## Built at Stellar Hacks: Full Orbit','## How it works','## Tech stack','## Run locally','## How to run','## License'];require('node:assert/strict').equal(a[0],'<!-- readme-schema: R1-web-app v1 + event-overlay -->');require('node:assert/strict').deepEqual(h,w);console.log('PASS')\"",
+        "expect": "PASS"
+      },
+      "commit": "docs: describe the Full Orbit caption demo",
+      "human_gate": false,
+      "allow_empty": false,
+      "status": "pending"
+    },
+    {
+      "id": "matinee:4",
+      "subsystem": "matinee",
+      "title": "Verify the built caption sequence in Chromium",
+      "plan": "docs/superpowers/plans/2026-12-23-matinee-captions.md",
+      "depends_on": [
+        "matinee:3"
+      ],
+      "effort": "medium",
+      "files": {
+        "create": [
+          "scripts/check-browser.mjs"
+        ],
+        "modify": [],
+        "test": []
+      },
+      "provides": [
+        "local browser acceptance result"
+      ],
+      "requires": [
+        "R1-web-app v1 + event-overlay README"
+      ],
+      "gate": {
+        "run": "npm.cmd ci --ignore-scripts --no-audit --no-fund && npm.cmd run check && npm.cmd run build && npm.cmd run test:browser",
+        "expect": "PASS Browser keyboard captions and status region"
+      },
+      "commit": "test: verify the Matinee caption flow in Chromium",
+      "human_gate": false,
+      "allow_empty": false,
+      "status": "pending"
+    }
+  ]
+}

@@ -44,3 +44,9 @@ Canonical branch is `main`. Use the live build system at `5c8eb43` until the rul
 - **Changed:** `docs/superpowers/specs/2026-12-23-matinee-captions-design.md` and this progress record.
 - **Verification:** written design checked against the original three samples, event baseline and private scope. The independent written-spec check is next.
 - **Next:** Independently review the written spec, then emit and validate the executable plan and manifest before running any product tasks.
+
+## 2026-12-23 · Step 1 complete
+
+- **Changed:** approved design, executable plan, manifest, stack tollgate, submission draft and runsheet.
+- **Verified:** independent written-spec and revised-plan reviews approved. Projected manifest matches the four exact task blocks, includes a valid dependency graph and has no unmatched required signatures. Node, package versions and installed Chrome passed readiness checks. Review confirmed that the four private tasks require no live deploy, key or funds gate.
+- **Next:** Orchestrate task `matinee:1` from the pushed plan. Scope-check and rerun every gate before pushing each task. Testnet deployment and public filing remain pending.

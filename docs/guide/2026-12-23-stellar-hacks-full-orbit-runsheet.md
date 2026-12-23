@@ -54,3 +54,7 @@ The owner has authorized reopening Step 1. **Next:** get explicit approval of th
 ## 2026-12-23 · Delegated design decision and written-spec check
 
 The owner delegated the design choice in response to the proposed design. The architect selected explicit layout declarations with the preserved scenario, recorded the written spec, and used the delegated review path. The independent reviewer found one blocking input-contract ambiguity. The corrected spec now states that each topic and the value are separately base64-encoded ScVals, as in Stellar RPC event responses. Re-review follows before plan authoring.
+
+## 2026-12-23 · Reconstructed architecture approved
+
+The corrected written spec passed independent review. The plan review verified all four task boundaries and the README gate, and required the clean-install Chromium keyboard checks now present in the plan. The manifest projected exactly from the reviewed tasks and validated. This supersedes the earlier paused architecture status. Step 2 can dispatch `matinee:1` from the committed plan.
