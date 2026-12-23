@@ -37,3 +37,10 @@ Canonical branch is `main`. Use the live build system at `5c8eb43` until the rul
 - **Changed:** the [runsheet](docs/guide/2026-12-23-stellar-hacks-full-orbit-runsheet.md) and this file.
 - **Verified:** the proposed design retains the established museum-game concept, three items, Tide Room and declared Stellar event-field locations. The pinned Stellar SDK already passed an isolated synthetic decode across both layouts. No application tests exist yet.
 - **Next:** Approve the proposed design, commit its written spec, and get that spec reviewed before planning. The user authorized the below-default architect session model for reopening. No product code was started.
+
+## 2026-12-23 · Step 1 design decision recorded
+
+- **Status:** Owner delegated the design and its review. Selected the declaration-driven design and wrote the implementation-facing spec.
+- **Changed:** `docs/superpowers/specs/2026-12-23-matinee-captions-design.md` and this progress record.
+- **Verification:** written design checked against the original three samples, event baseline and private scope. The independent written-spec check is next.
+- **Next:** Independently review the written spec, then emit and validate the executable plan and manifest before running any product tasks.
