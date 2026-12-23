@@ -74,3 +74,9 @@ Canonical branch is `main`. Use the live build system at `5c8eb43` until the rul
 - **Changed:** Task `matinee:4` added the terminating Chromium acceptance script. The product, README and all four scoped task commits are present.
 - **Verified:** The executor confirmed the missing-script failure. Orchestrator independently reran the exact clean-install, type-check, six-test, production-build and Chromium gate. At a 390-pixel viewport, keyboard activation played all three captions, the invalid event replaced the preceding caption with an unavailable message, and keyboard reset returned to the start. Focus and live-region markup were verified in Chromium. Screen-reader speech was outside this run.
 - **Next:** Step 2.5 remains omitted under the event's optional-video rule. Record the separate Step 3 closing gates. The local application is runnable with `npm ci` then `npm run dev`.
+
+## 2026-12-23 · Contest closing gates inventoried
+
+- **Changed:** the [closing ledger](docs/gates/2026-12-23-gate-ledger.md) and this progress record.
+- **Status:** Step 3 blocked for contest filing. The verified application is the private local build, and events are synthetic. Project-controlled Testnet evidence, authorized public licensing/visibility, and platform identity and submission consents are outstanding. The event allows the video to remain omitted.
+- **Next:** If the project is taken to contest filing, start with approval and a project-specific Testnet evidence plan. Preflight no private wallet or deployment is needed to run the verified local version.
