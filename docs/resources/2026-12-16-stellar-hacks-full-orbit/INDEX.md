@@ -69,7 +69,7 @@ Use this folder as the event source for the resumed project.
 
 ## Reuse verification · 2026-12-23
 
-Archive SHA-256: $archiveHash. Verified all 17 extracted files against the archive before this INDEX update.
+Archive SHA-256: `0af4e1dd5fd611a8f610649a78b23dab72fbbb00db11ca002cbe10906e6e276e`. Verified all 17 extracted files against the archive before this INDEX update.
 
 The live Details, Rules and Resources tabs confirm the deadline (December 29 at 20:00 UTC), one open pool, judging weights (30, 25, 25, 20), optional video, the public-source and Stellar execution requirements, and the listed Node and Stellar SDK baseline. The earlier stored-source conflicts and gaps are retained as historical observations. Build entries and participant details were outside this verification. The tab counters describe the original capture and are not current.
 

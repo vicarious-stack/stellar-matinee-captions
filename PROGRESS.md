@@ -15,3 +15,11 @@ Canonical branch is `main`. Use the live build system at `5c8eb43` until the rul
 - **Verified:** 17 archive entries matched their extracted files before the provenance update. The organizer's live detail, rules and resources pages confirmed the critical event facts. Git, gh, repository access and Node/npm passed the current probes.
 - **Next:** Recover and verify the accepted Matinee brief and the stopped architect bundle. If recovery fails, prepare a clearly identified reconstruction from the stop evidence for explicit design approval.
 - **Open items:** Data already marked as a gap remains recorded in the pack. Step 2.5 is optional for Full Orbit and omitted. Public actions remain gated.
+
+## 2026-12-23 · Step 0 handoff recovery
+
+- **Status:** The historical Step 0 PASS remains unverified. The live guide allows optional ideation to be skipped for the established Matinee Captions idea. No new idea-selection run was started.
+- **Changed:** `docs/idea-forge/2026-12-23-matinee-captions-established-concept.md`, resource INDEX checksum, and this progress record.
+- **Verified:** The recovery handoff stays within the concept and three pickups recorded by Dot. A local check with the exact SDK pin decoded three synthetic pickup/room pairs across two declared layouts and rejected a missing declared field. It did not exercise application code.
+- **Conflict recorded:** The stopped run's private artifacts, approval and six-task plan are missing from the canonical repository. Use the live kit's architecture approval gate and preserve the historical record rather than asserting approval for a reconstructed design.
+- **Next:** Recover the stopped Step 1 bundle if it becomes available. In parallel, prepare the smallest same-concept architecture proposal for explicit design approval.
