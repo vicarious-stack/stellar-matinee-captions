@@ -150,3 +150,10 @@ Canonical branch is `main`. Use the live build system at `5c8eb43` until the rul
 - **Verified:** The unauthenticated GitHub API reported public visibility and the anonymous source request returned the correct README. The project-owned Testnet evidence is linked in the draft.
 - **Files:** `README.md`, `docs/gates/2026-12-23-gate-ledger.md`, `docs/gates/submission-draft.md`, `PROGRESS.md`.
 - **Next:** Prepare the DoraHacks form using the approved entrant's signed-in session. Source licensing remains undecided. The final Submit action stays with the owner.
+
+## 2026-12-23 · DoraHacks copy prepared; sign-in pending
+
+- **Completed:** Prepared the organizer-facing description, public GitHub URL, Testnet references and run instructions in the submission draft.
+- **Verified:** The live Full Orbit page requires a repository link, accepts Testnet proof and lists the demo video as optional. Its header showed **Log in** in the available browser. The live entrant form remains unfilled.
+- **Files:** `docs/gates/submission-draft.md`, `docs/gates/2026-12-23-gate-ledger.md`, `PROGRESS.md`.
+- **Next:** The owner signs in to the intended DoraHacks profile. Re-check the profile identity, open the event's entry form, fill the draft fields and stop before Submit.

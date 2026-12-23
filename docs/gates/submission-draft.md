@@ -20,6 +20,18 @@ Public source repository [Matinee Captions](https://github.com/vicarious-stack/s
 - The project burner signed the creation transaction. RPC confirmed the contract's Wasm matched the reviewed build.
 - Successful pickup invocation [`a6778fc3ed36ca5f3c2e0d78b4ffb9867d42cc95cb3d7ba3412d393908947411`](https://stellar.expert/explorer/testnet/tx/a6778fc3ed36ca5f3c2e0d78b4ffb9867d42cc95cb3d7ba3412d393908947411) at ledger 6402512. The app decoder verified Blue shell, Amber coin and Green glass in Tide Room across both declared layouts. The [verification record](testnet-proof.json) retains the receipts and raw event XDR.
 
+### DoraHacks description
+
+A museum-game visitor who misses a pickup sound can read what the avatar collected and where. Matinee Captions uses two declared Stellar event layouts to read item and room fields. Its local keyboard-operable demo displays three synthetic pickups and an unavailable state for invalid data.
+
+The project-owned Testnet contract emitted Blue shell, Amber coin and Green glass in Tide Room in one transaction. The shipped decoder verified both event layouts against that receipt. The public repository includes the contract, test suite and proof verification instructions.
+
+- [Public source and run instructions](https://github.com/vicarious-stack/stellar-matinee-captions)
+- [Stellar Testnet contract](https://lab.stellar.org/r/testnet/contract/CC424HS4UY3Z4F5IEQLTJZNXGT5VNI22JNQX5SWEKUJPPMSKZ7733KFB)
+- [Verified Testnet transaction](https://stellar.expert/explorer/testnet/tx/a6778fc3ed36ca5f3c2e0d78b4ffb9867d42cc95cb3d7ba3412d393908947411)
+
+Use the verified public repository URL for the required source link. The event lists a demo video as optional. Entrant and team fields depend on the authorized profile. [Full Orbit requirements](https://dorahacks.io/hackathon/stellar-hacks-full-orbit/detail), [DoraHacks Build documentation](https://hellodorahacks.github.io/dorahacks-wiki/features/build/)
+
 ### Replay the Testnet check
 
 Run from the repository root using Node 24 after `npm ci`. The command reads public data through Stellar RPC and needs no wallet. Testnet resets and RPC history retention can limit later replay. The recorded proof remains in this repository. [Stellar RPC retention](https://developers.stellar.org/docs/data/apis/rpc/api-reference/methods/getTransaction)
