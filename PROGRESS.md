@@ -109,3 +109,10 @@ Canonical branch is `main`. Use the live build system at `5c8eb43` until the rul
 - **Files:** `docs/superpowers/plans/2026-12-23-testnet-proof.md`, `docs/superpowers/manifest.json`, `docs/gates/2026-12-23-gate-ledger.md`, `PROGRESS.md`.
 - **Verified:** The plan uses Stellar CLI 30.0.1 for the release Wasm, verifies the project signer and the receipt, and leaves deployment gated until the local checks pass.
 - **Next:** Execute task `matinee:5` locally. The approved transaction gates remain pending local green checks.
+
+## 2026-12-23 · Step 3 local proof fixture built
+
+- **Completed:** Task `matinee:5`. Added the isolated proof contract and a read-only verifier using the existing application logic.
+- **Files:** `contracts/testnet-proof/`, `scripts/verify-testnet-proof.mjs`, recorded in source commit `15e881b66b63c2c95fd8603cd82fb1ef1ad072ef`.
+- **Verified:** One native Rust fixture test, release Wasm built by Stellar CLI 30.0.1, strict TypeScript, six app tests, Vite production and verifier syntax. Local Wasm SHA-256 is `9e14fa384ab02ca423512ce0e63c93d0ea189a6c206077135423006248f65731`. The CLI reported a Windows dependency-path remapping warning; cross-machine Wasm reproducibility is unverified.
+- **Next:** Run the named, approved deployment gate and independently verify creation, the project burner and the deployed Wasm.

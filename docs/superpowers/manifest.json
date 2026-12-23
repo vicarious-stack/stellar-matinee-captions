@@ -170,7 +170,7 @@
       "commit": "feat: prepare the project Testnet proof fixture",
       "human_gate": false,
       "allow_empty": false,
-      "status": "pending"
+      "status": "done"
     },
     {
       "id": "matinee:6",
