@@ -23,3 +23,10 @@ Canonical branch is `main`. Use the live build system at `5c8eb43` until the rul
 - **Verified:** The recovery handoff stays within the concept and three pickups recorded by Dot. A local check with the exact SDK pin decoded three synthetic pickup/room pairs across two declared layouts and rejected a missing declared field. It did not exercise application code.
 - **Conflict recorded:** The stopped run's private artifacts, approval and six-task plan are missing from the canonical repository. Use the live kit's architecture approval gate and preserve the historical record rather than asserting approval for a reconstructed design.
 - **Next:** Recover the stopped Step 1 bundle if it becomes available. In parallel, prepare the smallest same-concept architecture proposal for explicit design approval.
+
+## 2026-12-23 · Step 1 recovery checkpoint
+
+- **Status:** BLOCKED on the missing approved work and architecture gate.
+- **Changed:** `docs/guide/2026-12-23-stellar-hacks-full-orbit-runsheet.md` and this file. Recorded the reported authority question, answer and provenance in a new dated note.
+- **Verification:** The approved commit and stopped commit are absent from the canonical remote. The reported bundle checksum does not match the available local transfer bundles. The authority note was checked against `STOP-REPORT.md`. No reviewed architecture or executable test target is available.
+- **Next:** Recover the stopped bundle and verify the original approved batons, then correct and re-audit Step 1. If the owner chooses to replace the missing architecture, start the fresh-design approval path documented in the [runsheet](docs/guide/2026-12-23-stellar-hacks-full-orbit-runsheet.md).
