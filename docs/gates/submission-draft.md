@@ -1,4 +1,4 @@
-# Matinee Captions — private Full Orbit submission draft
+# Matinee Captions — Full Orbit submission draft
 
 | Field | Draft value |
 | --- | --- |
@@ -11,7 +11,7 @@
 | Run instructions | Install with `npm ci`, start the local demo with `npm run dev` and open http://127.0.0.1:5173. No environment variables are needed. |
 | Demo video | Optional under event rules. Omitted for this project. |
 
-TBD-post-build: public repository URL
+Public source repository [Matinee Captions](https://github.com/vicarious-stack/stellar-matinee-captions).
 
 ### Project-owned Stellar Testnet evidence
 
@@ -28,4 +28,4 @@ Run from the repository root using Node 24 after `npm ci`. The command reads pub
 node scripts/verify-testnet-proof.mjs events CC424HS4UY3Z4F5IEQLTJZNXGT5VNI22JNQX5SWEKUJPPMSKZ7733KFB a6778fc3ed36ca5f3c2e0d78b4ffb9867d42cc95cb3d7ba3412d393908947411 GCQ7W63ENVRWQRSJWLOXFFGOERWLA3LFRZE2FGNJML5LVOJQ6T2VMOZZ
 ```
 
-Filing is held by the owner. A public repository URL and license are pending the release decision. [Official submission details](https://dorahacks.io/hackathon/stellar-hacks-full-orbit/detail)
+The final Submit action is held by the owner. Source licensing remains undecided. [Official submission details](https://dorahacks.io/hackathon/stellar-hacks-full-orbit/detail)

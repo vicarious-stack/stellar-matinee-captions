@@ -143,3 +143,10 @@ Canonical branch is `main`. Use the live build system at `5c8eb43` until the rul
 - **Completed:** Reopened gates 5 and 6 under the owner’s explicit direction. The owner reserved final Submit.
 - **Verified:** Active GitHub account `vicarious-stack` has ADMIN on the private repository. A history and filename scan returned no matches for common credential types. No remote Actions runs, issues or pull requests were listed. The official event page requires publicly readable source and showed a signed-out DoraHacks browser.
 - **Next:** Publish the repository, verify anonymous access, and resolve its public link in the README and submission draft. Then prepare the organizer form after sign-in under the owner-authorized DoraHacks profile. The owner has not selected a source license.
+
+## 2026-12-23 · Public source verified
+
+- **Completed:** Made the GitHub repository public from the owner-approved `vicarious-stack` account. Added the public source link to the submission draft and resolved the release wording in the README.
+- **Verified:** The unauthenticated GitHub API reported public visibility and the anonymous source request returned the correct README. The project-owned Testnet evidence is linked in the draft.
+- **Files:** `README.md`, `docs/gates/2026-12-23-gate-ledger.md`, `docs/gates/submission-draft.md`, `PROGRESS.md`.
+- **Next:** Prepare the DoraHacks form using the approved entrant's signed-in session. Source licensing remains undecided. The final Submit action stays with the owner.
