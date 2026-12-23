@@ -62,3 +62,9 @@ Canonical branch is `main`. Use the live build system at `5c8eb43` until the rul
 - **Changed:** the keyboard-operable player, responsive caption panel, two-layout sample sequence and sequence test.
 - **Verified:** the new sample test first failed on the missing module. Orchestrator independently reran type-check, all six tests and the Vite production build. File scope matched the plan. Fresh executor inherited the session settings.
 - **Next:** Task `matinee:3` writes the judge-facing README and passes the locked schema check.
+
+## 2026-12-23 · Task matinee:3 complete
+
+- **Changed:** the R1 web-app README with the Full Orbit `How to run` overlay and launch, test and build commands.
+- **Verified:** the bootstrap README failed the conformance gate. The replacement passed the same fence-aware check in both the executor and orchestrator sessions, and only the declared README changed.
+- **Next:** Task `matinee:4` runs a clean install, checks the product build and exercises the browser flow.
