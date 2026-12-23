@@ -123,3 +123,10 @@ Canonical branch is `main`. Use the live build system at `5c8eb43` until the rul
 - **Verified:** [Contract](https://lab.stellar.org/r/testnet/contract/CC424HS4UY3Z4F5IEQLTJZNXGT5VNI22JNQX5SWEKUJPPMSKZ7733KFB) and [creation transaction](https://stellar.expert/explorer/testnet/tx/9fd937de5d4776615e2ba94ea265203b9d68382497d404608093e009db77e26b) at ledger 6402497. RPC verified the signer, returned contract address and the deployed Wasm digest.
 - **Files:** `docs/gates/2026-12-23-gate-ledger.md`, `docs/gates/submission-draft.md`, `docs/superpowers/manifest.json`, `PROGRESS.md`.
 - **Next:** Invoke `play` once under the named approval, verify both event layouts via the shipped decoder, and push the verified proof.
+
+## 2026-12-23 · Step 3 owned Testnet captions verified
+
+- **Completed:** Task `matinee:7`. Invoked `play` once on the deployed project contract.
+- **Verified:** [Pickup transaction](https://stellar.expert/explorer/testnet/tx/a6778fc3ed36ca5f3c2e0d78b4ffb9867d42cc95cb3d7ba3412d393908947411) succeeded at ledger 6402512. Testnet RPC verified the Matinee signer and emitting contract. The shipped decoder returned Blue shell, Amber coin and Green glass in Tide Room. The CLI's event formatter panicked after send; the independent RPC and decoder check passed, and the invocation wasn't retried.
+- **Files:** `docs/gates/testnet-proof.json`, `docs/gates/2026-12-23-gate-ledger.md`, `docs/gates/submission-draft.md`, `docs/superpowers/manifest.json`, `README.md`, `PROGRESS.md`.
+- **Next:** Step 3 proof and the private draft are complete. The owner holds the visibility change and organizer filing.

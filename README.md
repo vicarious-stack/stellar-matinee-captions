@@ -7,7 +7,9 @@ A museum-game caption panel that tells visitors which object they picked up and 
 
 Open the local demo and press **Next event**. The first three events show the Blue shell, Amber coin and Green glass captions in the Tide Room. The fourth shows how the app handles an unavailable caption. The museum events are synthetic data encoded with the Stellar SDK.
 
-TBD-post-build: public repository URL and project Testnet evidence
+The project-owned [Stellar Testnet contract](https://lab.stellar.org/r/testnet/contract/CC424HS4UY3Z4F5IEQLTJZNXGT5VNI22JNQX5SWEKUJPPMSKZ7733KFB) emitted all three pickups in one [verified transaction](https://stellar.expert/explorer/testnet/tx/a6778fc3ed36ca5f3c2e0d78b4ffb9867d42cc95cb3d7ba3412d393908947411). The app decoder read both layouts from that receipt. [Proof and replay details](docs/gates/submission-draft.md)
+
+TBD-post-build: public repository URL
 
 ## What it does
 

@@ -1,0 +1,72 @@
+{
+  "fixtureSourceCommit": "15e881b66b63c2c95fd8603cd82fb1ef1ad072ef",
+  "wasmUploadTransaction": "ffcedcbbe8f7c0d6f78a6f370368c0b846155dba98547e8aed3671f4afb2699d",
+  "deploy": {
+    "network": "Stellar Testnet",
+    "contract": "CC424HS4UY3Z4F5IEQLTJZNXGT5VNI22JNQX5SWEKUJPPMSKZ7733KFB",
+    "sourceAccount": "GCQ7W63ENVRWQRSJWLOXFFGOERWLA3LFRZE2FGNJML5LVOJQ6T2VMOZZ",
+    "transactionHash": "9fd937de5d4776615e2ba94ea265203b9d68382497d404608093e009db77e26b",
+    "transactionLedger": 6402497,
+    "closedAt": "2026-12-23T14:29:03Z",
+    "status": "SUCCESS",
+    "envelopeXdr": "AAAAAgAAAACh+3tkbWNoRkmy3XKUziRssG1ljkmimali+rq5MPT1VgAAfTYAYbFiAAAAAgAAAAAAAAAAAAAAAQAAAAAAAAAYAAAAAQAAAAAAAAAAAAAAAKH7e2RtY2hGSbLdcpTOJGywbWWOSaKZqWL6urkw9PVWnhT6OEqwLKQjUSzg5jyT0OoYmmwgYHcTVCMAYkj2VzEAAAAAnhT6OEqwLKQjUSzg5jyT0OoYmmwgYHcTVCMAYkj2VzEAAAABAAAAAAAAAAIAAAAAAAAAAAAAAACh+3tkbWNoRkmy3XKUziRssG1ljkmimali+rq5MPT1Vp4U+jhKsCykI1Es4OY8k9DqGJpsIGB3E1QjAGJI9lcxAAAAAJ4U+jhKsCykI1Es4OY8k9DqGJpsIGB3E1QjAGJI9lcxAAAAAAAAAAAAAAABAAAAAAAAAAEAAAAHnhT6OEqwLKQjUSzg5jyT0OoYmmwgYHcTVCMAYkj2VzEAAAABAAAABgAAAAG5rh5cpjeeF6gkFzTltzT7VqNaS2F+ysRVEveySs//vQAAABQAAAABAAj6+wAAAAAAAABoAAAAAAAAfNIAAAABMPT1VgAAAEAyBztmS14kvesrBvj22lhxMqYOXw+8VOWOWfNkE/0Y++hd88tMVgNsI8Vo405aMq09UHDm7fKR+cO3ekPFO0EH",
+    "resultXdr": "AAAAAAAAXh8AAAAAAAAAAQAAAAAAAAAYAAAAAJOCqxoIK/VYRgeaEFFHgbo38Ttw3IRDjUp8VY9TfiQuAAAAAA==",
+    "wasmSha256": "9e14fa384ab02ca423512ce0e63c93d0ea189a6c206077135423006248f65731"
+  },
+  "invocation": {
+    "network": "Stellar Testnet",
+    "contract": "CC424HS4UY3Z4F5IEQLTJZNXGT5VNI22JNQX5SWEKUJPPMSKZ7733KFB",
+    "sourceAccount": "GCQ7W63ENVRWQRSJWLOXFFGOERWLA3LFRZE2FGNJML5LVOJQ6T2VMOZZ",
+    "transactionHash": "a6778fc3ed36ca5f3c2e0d78b4ffb9867d42cc95cb3d7ba3412d393908947411",
+    "transactionLedger": 6402512,
+    "closedAt": "2026-12-23T14:30:18Z",
+    "status": "SUCCESS",
+    "envelopeXdr": "AAAAAgAAAACh+3tkbWNoRkmy3XKUziRssG1ljkmimali+rq5MPT1VgAAHWsAYbFiAAAAAwAAAAAAAAAAAAAAAQAAAAAAAAAYAAAAAAAAAAG5rh5cpjeeF6gkFzTltzT7VqNaS2F+ysRVEveySs//vQAAAARwbGF5AAAAAAAAAAAAAAABAAAAAAAAAAIAAAAGAAAAAbmuHlymN54XqCQXNOW3NPtWo1pLYX7KxFUS97JKz/+9AAAAFAAAAAEAAAAHnhT6OEqwLKQjUSzg5jyT0OoYmmwgYHcTVCMAYkj2VzEAAAAAAAYw6wAAAAAAAAAAAAAAAAAAHQcAAAABMPT1VgAAAEAarVa5vUI04YBMXtnJS94/baIsgHx2Se8VcKbxHLHPROdTFVdfvbJEVXAXx5EF6pcXigq16rtgsJx8l/azL1MA",
+    "resultXdr": "AAAAAAAACewAAAAAAAAAAQAAAAAAAAAYAAAAAFw7UNapziGcYqD/ug0xaIrsQorECcytSwVPMYZ9rSzvAAAAAA==",
+    "pickups": [
+      {
+        "layout": "topic-item",
+        "topics": [
+          "AAAADwAAAAZwaWNrdXAAAA==",
+          "AAAADgAAAApCbHVlIHNoZWxsAAA="
+        ],
+        "value": "AAAAEQAAAAEAAAABAAAADwAAAARyb29tAAAADgAAAAlUaWRlIFJvb20AAAA=",
+        "caption": {
+          "ok": true,
+          "item": "Blue shell",
+          "room": "Tide Room"
+        },
+        "eventXdr": "AAAAAAAAAAG5rh5cpjeeF6gkFzTltzT7VqNaS2F+ysRVEveySs//vQAAAAEAAAAAAAAAAgAAAA8AAAAGcGlja3VwAAAAAAAOAAAACkJsdWUgc2hlbGwAAAAAABEAAAABAAAAAQAAAA8AAAAEcm9vbQAAAA4AAAAJVGlkZSBSb29tAAAA"
+      },
+      {
+        "layout": "value-item",
+        "topics": [
+          "AAAADwAAAAZwaWNrdXAAAA==",
+          "AAAADwAAAAhsYXlvdXRfMg==",
+          "AAAADgAAAAlUaWRlIFJvb20AAAA="
+        ],
+        "value": "AAAAEQAAAAEAAAABAAAADwAAAARpdGVtAAAADgAAAApBbWJlciBjb2luAAA=",
+        "caption": {
+          "ok": true,
+          "item": "Amber coin",
+          "room": "Tide Room"
+        },
+        "eventXdr": "AAAAAAAAAAG5rh5cpjeeF6gkFzTltzT7VqNaS2F+ysRVEveySs//vQAAAAEAAAAAAAAAAwAAAA8AAAAGcGlja3VwAAAAAAAPAAAACGxheW91dF8yAAAADgAAAAlUaWRlIFJvb20AAAAAAAARAAAAAQAAAAEAAAAPAAAABGl0ZW0AAAAOAAAACkFtYmVyIGNvaW4AAA=="
+      },
+      {
+        "layout": "topic-item",
+        "topics": [
+          "AAAADwAAAAZwaWNrdXAAAA==",
+          "AAAADgAAAAtHcmVlbiBnbGFzcwA="
+        ],
+        "value": "AAAAEQAAAAEAAAABAAAADwAAAARyb29tAAAADgAAAAlUaWRlIFJvb20AAAA=",
+        "caption": {
+          "ok": true,
+          "item": "Green glass",
+          "room": "Tide Room"
+        },
+        "eventXdr": "AAAAAAAAAAG5rh5cpjeeF6gkFzTltzT7VqNaS2F+ysRVEveySs//vQAAAAEAAAAAAAAAAgAAAA8AAAAGcGlja3VwAAAAAAAOAAAAC0dyZWVuIGdsYXNzAAAAABEAAAABAAAAAQAAAA8AAAAEcm9vbQAAAA4AAAAJVGlkZSBSb29tAAAA"
+      }
+    ]
+  }
+}
