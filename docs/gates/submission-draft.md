@@ -10,7 +10,7 @@ Paste into DoraHacks. The entrant reviews team details and presses Submit.
 | Source | https://github.com/vicarious-stack/stellar-matinee-captions |
 | Stack | TypeScript, Stellar JavaScript SDK 17.4.0, Soroban, Vite, native browser DOM |
 | Run instructions | Node 22.12+. `npm ci` then `npm run dev`, open http://127.0.0.1:5173. Live check: `npm run verify:testnet`. No environment variables needed. |
-| Demo video | Optional under event rules. None. |
+| Demo video | [Captioned demo video](https://github.com/vicarious-stack/stellar-matinee-captions/releases/tag/demo-walkthrough) |
 
 ## Description
 

@@ -7,6 +7,8 @@ It is for people who build museum or exhibit games on Stellar and need visitors 
 
 ## Demo
 
+[Watch the demo video](https://github.com/vicarious-stack/stellar-matinee-captions/releases/tag/demo-walkthrough) (2:00, captioned MP4).
+
 Start the local demo and press **Next event**. The first three events show the Blue shell, Amber coin and Green glass captions in the Tide Room. The fourth shows how the app handles an unavailable caption.
 
 The project-owned [Stellar Testnet contract](https://lab.stellar.org/r/testnet/contract/CC424HS4UY3Z4F5IEQLTJZNXGT5VNI22JNQX5SWEKUJPPMSKZ7733KFB) emitted all three pickups in one [transaction](https://stellar.expert/explorer/testnet/tx/a6778fc3ed36ca5f3c2e0d78b4ffb9867d42cc95cb3d7ba3412d393908947411).
