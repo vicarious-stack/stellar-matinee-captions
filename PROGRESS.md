@@ -95,3 +95,10 @@ Canonical branch is `main`. Use the live build system at `5c8eb43` until the rul
 - **Files:** `docs/gates/2026-12-23-gate-ledger.md`, `PROGRESS.md`.
 - **Verified:** Stellar CLI read the public account address `GCQ7W63ENVRWQRSJWLOXFFGOERWLA3LFRZE2FGNJML5LVOJQ6T2VMOZZ` from the named identity.
 - **Next:** Claim official Friendbot Testnet XLM and verify the funding receipt.
+
+## 2026-12-23 · Step 3 Friendbot funding verified
+
+- **Completed:** Funded this project's burner with official Stellar Testnet Friendbot.
+- **Files:** `docs/gates/2026-12-23-gate-ledger.md`, `PROGRESS.md`.
+- **Verified:** Testnet RPC returned a successful funding transaction `fa317ab9504e3c3f5463d2a8d5d26d356e479a8c4c0f1cb5d318808659ba8dd2` at ledger 6402402 and found the account at the recorded public address.
+- **Next:** Verify the project fixture Wasm and read-only proof command locally, then deploy on Testnet using the approved burner.
