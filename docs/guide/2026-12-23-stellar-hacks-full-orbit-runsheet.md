@@ -50,3 +50,7 @@ The owner confirmed that Dot's bundle is unavailable and authorized reopening St
 ### Current gate
 
 The owner has authorized reopening Step 1. **Next:** get explicit approval of the proposed design, write and commit the approved design spec, get that written spec reviewed, and only then enter executor-ready planning.
+
+## 2026-12-23 · Delegated design decision and written-spec check
+
+The owner delegated the design choice in response to the proposed design. The architect selected explicit layout declarations with the preserved scenario, recorded the written spec, and used the delegated review path. The independent reviewer found one blocking input-contract ambiguity. The corrected spec now states that each topic and the value are separately base64-encoded ScVals, as in Stellar RPC event responses. Re-review follows before plan authoring.
