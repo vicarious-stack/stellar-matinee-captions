@@ -11,7 +11,7 @@ Event: Stellar Hacks Full Orbit, one open pool, deadline 2026-12-29 20:00 UTC. T
 | Question | Decision | Source |
 | --- | --- | --- |
 | What authorizes the work? | Current owner direction reopens Step 1 in this session and delegates the design choice. The original authority question is preserved as a dated historical note. | Current conversation and the [runsheet](../../guide/2026-12-23-stellar-hacks-full-orbit-runsheet.md) |
-| How are layout changes handled? | Use explicit declarations. Fixed handlers duplicate parsing and automatic location inference can show a wrong caption. | Owner-approved concept scope, [stop report](../../../STOP-REPORT.md), and the SDK probe |
+| How are layout changes handled? | Use explicit declarations. Fixed handlers duplicate parsing and automatic location inference can show a wrong caption. | Owner-approved concept scope, [stop report](../../history/STOP-REPORT.md), and the SDK probe |
 | What does this build demonstrate? | Three synthetic pickup events run locally in a prepared sequence, across two declared layouts. | Stop report and recovered concept |
 | What is required for contest filing? | The event requires public source and genuine on-chain proof. Testnet writes and outward actions remain separately gated. | [Official rules](https://dorahacks.io/hackathon/stellar-hacks-full-orbit/rules) and private resume scope |
 

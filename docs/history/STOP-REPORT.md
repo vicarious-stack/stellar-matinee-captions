@@ -1,3 +1,5 @@
+> **Historical record, not the current state.** This report describes an earlier attempt that stopped before any code was written. The project now builds, runs and has a Testnet proof; see the [README](../../README.md).
+
 # P04 Matinee Captions | Stop report
 
 ## Status

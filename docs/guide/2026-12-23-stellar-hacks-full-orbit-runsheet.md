@@ -4,7 +4,7 @@
 - **Event** Full Orbit, one open prize pool. Deadline 2026-12-29 20:00 UTC.
 - **Goal** Preserve Matinee Captions' museum-game accessibility concept. A Deaf visitor sees which object their avatar found and where, based on declared Stellar event-field locations.
 - **Tollgate** [2026-12-23-tollgate.md](../tollgate/2026-12-23-tollgate.md).
-- **Handoff** [Established concept](../idea-forge/2026-12-23-matinee-captions-established-concept.md), [historical stop report](../../STOP-REPORT.md), [repository audit](../../AUDIT.md).
+- **Handoff** [Established concept](../idea-forge/2026-12-23-matinee-captions-established-concept.md), [historical stop report](../history/STOP-REPORT.md), [repository audit](../history/AUDIT.md).
 
 ## Decisions
 

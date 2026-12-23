@@ -1,64 +1,60 @@
+/**
+ * Re-checks docs/gates/testnet-proof.json against public Testnet. Needs no wallet or key.
+ * Transactions are read from Horizon, which keeps them long after RPC drops their receipts.
+ */
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
+import { readFile } from 'node:fs/promises';
 import { Address, Networks, rpc, StrKey, TransactionBuilder, xdr } from '@stellar/stellar-sdk';
 import { decodeCaption } from '../src/decoder.ts';
 
-const [mode, contract, hash, burner, wasmHash] = process.argv.slice(2);
-assert(['deploy', 'events'].includes(mode), 'Choose deploy or events');
-const endpoint = 'https://soroban-testnet.stellar.org';
-const server = new rpc.Server(endpoint, { timeout: 8000 });
+const HORIZON_URL = 'https://horizon-testnet.stellar.org';
+const RPC_URL = 'https://soroban-testnet.stellar.org';
+const proof = JSON.parse(await readFile(new URL('../docs/gates/testnet-proof.json', import.meta.url), 'utf8'));
+const { deploy, invocation } = proof;
+const sha256 = (bytes) => createHash('sha256').update(bytes).digest('hex');
+const pass = (message) => console.log(`PASS  ${message}`);
 
-assert(StrKey.isValidContract(contract), 'Expected a Stellar contract ID');
-assert(StrKey.isValidEd25519PublicKey(burner), 'Expected the public burner address');
-assert.match(hash ?? '', /^[a-f0-9]{64}$/, 'Expected a transaction hash');
-
-const receipt = await server.getTransaction(hash);
-assert.equal(receipt.status, rpc.Api.GetTransactionStatus.SUCCESS);
-assert.equal(receipt.txHash, hash);
-const envelope = TransactionBuilder.fromXDR(receipt.envelopeXdr.toXDR('base64'), Networks.TESTNET);
-assert.equal(envelope.source, burner);
-assert.equal(Buffer.from(envelope.hash()).toString('hex'), hash);
-
-const proof = {
-  network: 'Stellar Testnet',
-  contract,
-  sourceAccount: burner,
-  transactionHash: hash,
-  transactionLedger: receipt.ledger,
-  closedAt: new Date(Number(receipt.createdAt) * 1000).toISOString(),
-  status: receipt.status,
-  envelopeXdr: receipt.envelopeXdr.toXDR('base64'),
-  resultXdr: receipt.resultXdr.toXDR('base64'),
-};
-
-if (mode === 'deploy') {
-  assert.match(wasmHash ?? '', /^[a-f0-9]{64}$/, 'Expected a Wasm SHA-256');
-  assert.equal(receipt.returnValue?.type, 'scvAddress', 'Expected a contract creation receipt');
-  assert.equal(Address.fromScAddress(receipt.returnValue.address).toString(), contract);
-  const wasm = await server.getContractWasmByContractId(contract);
-  assert.equal(createHash('sha256').update(wasm).digest('hex'), wasmHash);
-  proof.wasmSha256 = wasmHash;
-} else {
-  const events = receipt.events.contractEventsXdr.flat()
-    .filter(event => event.type.name === 'contract'
-      && event.contractId
-      && StrKey.encodeContract(event.contractId.toBytes()) === contract);
-  assert.equal(events.length, 3);
-  const items = ['Blue shell', 'Amber coin', 'Green glass'];
-  const tag = xdr.ScVal.scvSymbol('pickup').toXDR('base64');
-  const marker = xdr.ScVal.scvSymbol('layout_2').toXDR('base64');
-  proof.pickups = events.map((event, index) => {
-    const { topics: scTopics, data } = event.body.v0;
-    const topics = scTopics.map(topic => topic.toXDR('base64'));
-    const value = data.toXDR('base64');
-    const layout = index === 1 ? 'value-item' : 'topic-item';
-    assert.equal(topics[0], tag);
-    assert.equal(topics.length, index === 1 ? 3 : 2);
-    if (index === 1) assert.equal(topics[1], marker);
-    const caption = decodeCaption({ layout, topics, value });
-    assert.deepEqual(caption, { ok: true, item: items[index], room: 'Tide Room' });
-    return { layout, topics, value, caption, eventXdr: event.toXDR('base64') };
-  });
+/** Confirms a recorded transaction, its signer, and the return value and events it produced. */
+async function checkTransaction(record, returnValue, events) {
+  const hash = record.transactionHash;
+  const response = await fetch(`${HORIZON_URL}/transactions/${hash}`, { signal: AbortSignal.timeout(15_000) });
+  assert.equal(response.status, 200, `Horizon has no transaction ${hash} (was Testnet reset?)`);
+  const found = await response.json();
+  assert.equal(found.successful, true);
+  const envelope = TransactionBuilder.fromXDR(found.envelope_xdr, Networks.TESTNET);
+  assert.equal(Buffer.from(envelope.hash()).toString('hex'), hash);
+  assert.equal(envelope.source, record.sourceAccount);
+  // The on-chain result commits to sha256(return value + events).
+  const expected = sha256(new xdr.InvokeHostFunctionSuccessPreImage({ returnValue, events }).toXDR());
+  const result = xdr.TransactionResult.fromXDR(found.result_xdr, 'base64').toJSON();
+  assert.equal(result.result.tx_success[0].op_inner.invoke_host_function.success, expected);
 }
 
-process.stdout.write(JSON.stringify(proof, null, 2) + '\n');
+await checkTransaction(deploy, xdr.ScVal.scvAddress(new Address(deploy.contract).toScAddress()), []);
+pass(`creation transaction made ${deploy.contract}`);
+
+assert.equal(invocation.contract, deploy.contract);
+const events = invocation.pickups.map((pickup) => xdr.ContractEvent.fromXDR(pickup.eventXdr, 'base64'));
+await checkTransaction(invocation, xdr.ScVal.scvVoid(), events);
+pass(`pickup transaction ${invocation.transactionHash} emitted exactly the recorded events`);
+
+const items = ['Blue shell', 'Amber coin', 'Green glass'];
+assert.equal(events.length, items.length);
+events.forEach((event, index) => {
+  assert.equal(StrKey.encodeContract(event.contractId.toBytes()), deploy.contract);
+  const { topics, data } = event.body.v0;
+  const caption = decodeCaption({
+    layout: invocation.pickups[index].layout,
+    topics: topics.map((topic) => topic.toXDR('base64')),
+    value: data.toXDR('base64'),
+  });
+  assert.deepEqual(caption, { ok: true, item: items[index], room: 'Tide Room' });
+  pass(`event ${index + 1} decodes to "${caption.item} picked up in the ${caption.room}."`);
+});
+
+const server = new rpc.Server(RPC_URL, { timeout: 15_000 });
+const wasm = await server.getContractWasmByContractId(deploy.contract);
+assert.equal(sha256(wasm), deploy.wasmSha256);
+pass('deployed contract still runs the recorded Wasm');
+console.log('All Testnet evidence verified.');

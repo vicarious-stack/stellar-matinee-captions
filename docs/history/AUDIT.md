@@ -1,10 +1,12 @@
+> **Historical record, not the current state.** This audit describes the repository as it was before the build. The project now builds, runs and has a Testnet proof; see the [README](../../README.md).
+
 # Repository audit
 
 Build-system checklist pinned to [`5c8eb43`](https://github.com/bitnormie01/build-system/tree/5c8eb434dd84d69aad8f6ad757c6a731a5e7f7ca). Event is [Stellar Hacks: Full Orbit](https://dorahacks.io/hackathon/stellar-hacks-full-orbit/detail). The active GitHub identity `vicarious-stack` has `ADMIN` access.
 
 ## Audited head and concept
 
-`main` was `9df6fe8f6d66849632576d143bc1057da593361d`, the only commit. [README.md](README.md) and [STOP-REPORT.md](STOP-REPORT.md) describe a museum-game accessibility tool that turns declared Stellar event fields into captions identifying the object a Deaf visitor's avatar found and its room.
+`main` was `9df6fe8f6d66849632576d143bc1057da593361d`, the only commit. [README.md](../../README.md) and [STOP-REPORT.md](STOP-REPORT.md) describe a museum-game accessibility tool that turns declared Stellar event fields into captions identifying the object a Deaf visitor's avatar found and its room.
 
 | Step | Status | Evidence and missing work |
 | --- | --- | --- |

@@ -13,3 +13,13 @@ Updated 2026-12-23 UTC. Closing pass. GitHub reports `vicarious-stack` as the ac
 | 7. Submit the entry | Closing · C while owner holds filing | After separate release and identity verification, the owner controls the final Submit action and confirmation. | Finalizes an organizer-facing entry. | Held by owner. |
 
 Proposed order is 1 → 2 → 3 → 4. The proof uses synthetic app data. Step 2.5 remains optional under the event rules. The repository is publicly readable. The owner holds the final Submit action. [Full Orbit requirements](https://dorahacks.io/hackathon/stellar-hacks-full-orbit/detail)
+
+## Final polish, 2026-12-23
+
+The owner approved an MIT license and a further Testnet-only key for this repository.
+
+| Gate | Status | Evidence |
+| --- | --- | --- |
+| MIT license | Done | [`LICENSE`](../../LICENSE). This replaces the earlier "licensing undecided" notes. |
+| Extend contract and Wasm TTL, so the proof stays live through judging | Done | Testnet key `full-orbit-matinee-captions-ttl`, public key `GB3JFC7OL2BZGTAWCWG2FRZM7VEO7SZY4T5TPRAQTT4HJUK3XRAVPX7J`. Live until about ledger 9403228. The key did not deploy or emit anything. |
+| Proof check that outlasts RPC receipt retention | Done | `npm run verify:testnet` reads Horizon. |

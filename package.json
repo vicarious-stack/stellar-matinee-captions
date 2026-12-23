@@ -1,16 +1,19 @@
 {
   "name": "stellar-matinee-captions",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "engines": { "node": ">=22.12.0" },
   "scripts": {
     "dev": "vite --host 127.0.0.1 --strictPort",
-    "test": "node --experimental-strip-types --test --test-reporter=tap",
+    "test": "node --experimental-strip-types --test --test-reporter=tap \"tests/*.test.ts\"",
     "test:browser": "node scripts/check-browser.mjs",
     "check": "tsc --noEmit && npm test",
     "build": "tsc --noEmit && vite build",
+    "verify:testnet": "node --experimental-strip-types scripts/verify-testnet-proof.mjs",
     "preview": "vite preview --host 127.0.0.1 --strictPort"
   },
+  "overrides": { "axios": "1.23.0" },
   "dependencies": { "@stellar/stellar-sdk": "17.4.0" },
-  "devDependencies": { "@types/node": "24.10.1", "playwright": "1.66.1", "typescript": "5.9.3", "vite": "7.3.0" }
+  "devDependencies": { "@types/node": "24.10.1", "playwright": "1.66.1", "typescript": "5.9.3", "vite": "7.3.8" }
 }
