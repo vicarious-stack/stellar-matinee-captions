@@ -13,6 +13,8 @@
 
 TBD-post-build: public repository URL
 
-TBD-post-build: project Testnet contract ID or transaction proof
+TBD-post-build: project-owned Stellar Testnet contract, deployment receipt and pickup event transaction
+
+The project will verify that its own contract emits Blue shell, Amber coin and Green glass in Tide Room. The verification will check the successful transaction, emitting contract and both declared layouts through the shipped caption decoder.
 
 The filing gate remains pending until the deployment, public repo and account approvals are available. [Official submission details](https://dorahacks.io/hackathon/stellar-hacks-full-orbit/detail)

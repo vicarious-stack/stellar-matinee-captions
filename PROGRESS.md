@@ -80,3 +80,11 @@ Canonical branch is `main`. Use the live build system at `5c8eb43` until the rul
 - **Changed:** the [closing ledger](docs/gates/2026-12-23-gate-ledger.md) and this progress record.
 - **Status:** Step 3 blocked for contest filing. The verified application is the private local build, and events are synthetic. Project-controlled Testnet evidence, authorized public licensing/visibility, and platform identity and submission consents are outstanding. The event allows the video to remain omitted.
 - **Next:** If the project is taken to contest filing, start with approval and a project-specific Testnet evidence plan. Preflight no private wallet or deployment is needed to run the verified local version.
+
+## 2026-12-23 · Step 3 closing ledger pushed
+
+- **Completed:** Planned project-owned Stellar Testnet proof and updated the private submission draft with exact evidence fields.
+- **Files:** `docs/gates/2026-12-23-gate-ledger.md`, `docs/gates/submission-draft.md`, `PROGRESS.md`.
+- **Verified:** Browser reached the official deployment guide. Active GitHub identity and private repository access were checked. No Testnet action ran at this checkpoint.
+- **Next:** Prepare and verify a fixture that emits the three Tide Room pickups and a script that verifies both declared layouts through the shipped decoder. The build system's gate concierge requires named approval before using the Testnet burner, claiming funds, or sending transactions.
+- **Open:** The proof needs a funded project-only Testnet account. Public visibility and DoraHacks filing are held by the owner.
