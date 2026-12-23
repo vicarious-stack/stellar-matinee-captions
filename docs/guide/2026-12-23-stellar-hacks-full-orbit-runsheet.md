@@ -27,3 +27,26 @@ The fresh design review can compare a small declarative layout decoder, fixed ca
 - **1 PARTIAL / BLOCKED.** The exact bundle at SHA-256 `3d44e0da47a7071a23cbc9199734970217a3f3f60381d93fab106d4c76f0bc8c` and the accepted brief commit are unavailable. The report names six tasks but provides no task bodies or plan fields. There is no reconstructed design or plan approval.
 - **2 / 3 pending.** **2.5** omitted because the event rules make video optional.
 - **Next action:** import the matching Step 1 bundle if supplied, preserving Git history, then verify the approval and manifest/plan and append the authority decision to the actual committed runsheet. Run independent conformance before Step 2. If the bundle cannot be supplied, start a fresh Step 1 using the recovered concept, explicitly approve its design and written spec, and review the new plan before dispatch. In Codex a fresh architect uses `gpt-6.3-astra · high`; the current session reports `gpt-6.2-sol · high` and would require the owner's go before taking that seat. A one-task documentary architecture fix uses the one-task row after the original evidence is available.
+
+## 2026-12-23 · Reopened architect session and design proposal
+
+The owner confirmed that Dot's bundle is unavailable and authorized reopening Step 1 in this session while preserving the original concept. This session reports `gpt-6.2-sol · high`. The fresh architect seat's default is `gpt-6.3-astra · high`; the owner's explicit go covers this session's setting. The prior design artifacts remain unavailable. The reopened-session approval precedes separate approval of this proposal.
+
+### Approaches considered
+
+1. **Recommended · declarative decoding.** A small static TypeScript web app uses the Stellar SDK to decode event topics and values. Two local, reviewable declarations map the location of the item and room in each layout. Adding a new known layout changes its declaration and fixtures.
+2. **Fixed handlers per layout.** Each version has separate parsing logic. This would complete the sample, but it makes a move between topics and values an implementation change.
+3. **Automatic location inference.** This could read unknown layouts, but guessing can put the wrong item or room in a player's caption. It falls outside the concept.
+
+### Proposed design for owner approval
+
+- **Product.** A silent-capable museum-game caption panel with three sample pickups in order: Blue shell, Amber coin and Green glass, each in the Tide Room. A keyboard-operable step control advances the event. The caption stays visible, with item and room together. The result is exposed through a polite live region.
+- **Input.** Each prepared fixture contains a layout identifier, Stellar ScVal XDR topics and a payload value. The fixture data is explicitly described as synthetic. The two layout declarations are part of the app. Layout A reads the item from a topic and the room from a value map. Layout B reads the item from the value map and the room from a topic. The caption output is independent of this movement.
+- **Boundaries and errors.** The decoder returns two validated text fields or a typed failure. Missing and malformed XDR, unknown layouts and unsupported field types show an unavailable message without a pickup caption. Rendering inserts decoded data as text. It never infers a location or clips intent from another event.
+- **Acceptance.** Use `@stellar/stellar-sdk@17.4.0` with the event's Node baseline, strict TypeScript and a small static build. Test both layouts, the three expected captions, malformed inputs and unknown layouts. Verify local start/build and keyboard activation in a browser. Inspect live-region announcements and disclose limits of assistive-technology verification.
+- **Scope.** No audio transcription, asset transfers, accounts, wallet requirement, general-purpose game, live player tracking, layout guessing or public publish in the private local milestone. Any later Testnet deployment or public submission has a separate approval and must supply its own real evidence.
+- **Subsystems.** Keep canonically separable decoder/fixture and interface responsibilities. The initial app is a small single deliverable, so one reviewed plan with staged gates is sufficient unless the written spec identifies a genuinely independent subsystem.
+
+### Current gate
+
+The owner has authorized reopening Step 1. **Next:** get explicit approval of the proposed design, write and commit the approved design spec, get that written spec reviewed, and only then enter executor-ready planning.

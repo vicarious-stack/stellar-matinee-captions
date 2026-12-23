@@ -30,3 +30,10 @@ Canonical branch is `main`. Use the live build system at `5c8eb43` until the rul
 - **Changed:** `docs/guide/2026-12-23-stellar-hacks-full-orbit-runsheet.md` and this file. Recorded the reported authority question, answer and provenance in a new dated note.
 - **Verification:** The approved commit and stopped commit are absent from the canonical remote. The reported bundle checksum does not match the available local transfer bundles. The authority note was checked against `STOP-REPORT.md`. No reviewed architecture or executable test target is available.
 - **Next:** Recover the stopped bundle and verify the original approved batons, then correct and re-audit Step 1. If the owner chooses to replace the missing architecture, start the fresh-design approval path documented in the [runsheet](docs/guide/2026-12-23-stellar-hacks-full-orbit-runsheet.md).
+
+## 2026-12-23 · Step 1 reopened and proposal presented
+
+- **Status:** In progress, waiting for the design-approval gate. The owner confirmed that Dot's bundle is unavailable and explicitly authorized reopening Step 1 in the current session.
+- **Changed:** the [runsheet](docs/guide/2026-12-23-stellar-hacks-full-orbit-runsheet.md) and this file.
+- **Verified:** the proposed design retains the established museum-game concept, three items, Tide Room and declared Stellar event-field locations. The pinned Stellar SDK already passed an isolated synthetic decode across both layouts. No application tests exist yet.
+- **Next:** Approve the proposed design, commit its written spec, and get that spec reviewed before planning. The user authorized the below-default architect session model for reopening. No product code was started.
