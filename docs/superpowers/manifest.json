@@ -36,7 +36,7 @@
       "commit": "feat: decode declared Stellar caption fields",
       "human_gate": false,
       "allow_empty": false,
-      "status": "pending"
+      "status": "done"
     },
     {
       "id": "matinee:2",
@@ -73,7 +73,7 @@
       "commit": "feat: play the accessible museum caption sequence",
       "human_gate": false,
       "allow_empty": false,
-      "status": "pending"
+      "status": "done"
     },
     {
       "id": "matinee:3",
@@ -104,7 +104,7 @@
       "commit": "docs: describe the Full Orbit caption demo",
       "human_gate": false,
       "allow_empty": false,
-      "status": "pending"
+      "status": "done"
     },
     {
       "id": "matinee:4",
@@ -135,7 +135,114 @@
       "commit": "test: verify the Matinee caption flow in Chromium",
       "human_gate": false,
       "allow_empty": false,
+      "status": "done"
+    },
+    {
+      "id": "matinee:5",
+      "subsystem": "matinee",
+      "title": "Build the local Testnet proof fixture and read-only verifier",
+      "plan": "docs/superpowers/plans/2026-12-23-testnet-proof.md",
+      "depends_on": [
+        "matinee:1"
+      ],
+      "effort": "medium",
+      "files": {
+        "create": [
+          "contracts/testnet-proof/.gitignore",
+          "contracts/testnet-proof/Cargo.toml",
+          "contracts/testnet-proof/Cargo.lock",
+          "contracts/testnet-proof/src/lib.rs",
+          "scripts/verify-testnet-proof.mjs"
+        ],
+        "modify": [],
+        "test": []
+      },
+      "provides": [
+        "Locked Matinee Captions fixture Wasm and read-only verifier"
+      ],
+      "requires": [
+        "decodeCaption(event: PickupEvent): CaptionResult"
+      ],
+      "gate": {
+        "run": "cargo test --locked --manifest-path contracts/testnet-proof/Cargo.toml && stellar contract build --locked --optimize=false --manifest-path contracts/testnet-proof/Cargo.toml && npm.cmd run check && npm.cmd run build",
+        "expect": "test result: ok"
+      },
+      "commit": "feat: prepare the project Testnet proof fixture",
+      "human_gate": false,
+      "allow_empty": false,
       "status": "pending"
+    },
+    {
+      "id": "matinee:6",
+      "subsystem": "matinee",
+      "title": "Deploy and verify the owned Testnet contract",
+      "plan": "docs/superpowers/plans/2026-12-23-testnet-proof.md",
+      "depends_on": [
+        "matinee:5"
+      ],
+      "effort": "high",
+      "model_tier": "top",
+      "files": {
+        "create": [],
+        "modify": [
+          "docs/gates/2026-12-23-gate-ledger.md",
+          "PROGRESS.md"
+        ],
+        "test": []
+      },
+      "provides": [
+        "Successful deployment receipt and project contract ID"
+      ],
+      "requires": [
+        "Locked Matinee Captions fixture Wasm and read-only verifier"
+      ],
+      "gate": {
+        "run": "node scripts/verify-testnet-proof.mjs deploy $env:PROOF_CONTRACT_ID $env:PROOF_DEPLOY_TX $env:PROOF_BURNER_ADDRESS $env:PROOF_WASM_SHA256",
+        "expect": "wasmSha256"
+      },
+      "commit": "Step 3: Record verified owned Testnet deployment",
+      "human_gate": true,
+      "gate_profile": "deploy",
+      "allow_empty": false,
+      "status": "gate_pending"
+    },
+    {
+      "id": "matinee:7",
+      "subsystem": "matinee",
+      "title": "Emit and verify the three caption events",
+      "plan": "docs/superpowers/plans/2026-12-23-testnet-proof.md",
+      "depends_on": [
+        "matinee:6"
+      ],
+      "effort": "high",
+      "model_tier": "top",
+      "files": {
+        "create": [
+          "docs/gates/testnet-proof.json"
+        ],
+        "modify": [
+          "docs/gates/2026-12-23-gate-ledger.md",
+          "docs/gates/submission-draft.md",
+          "README.md",
+          "PROGRESS.md"
+        ],
+        "test": []
+      },
+      "provides": [
+        "Verified project pickup receipt and decoded captions"
+      ],
+      "requires": [
+        "Successful deployment receipt and project contract ID"
+      ],
+      "gate": {
+        "run": "node scripts/verify-testnet-proof.mjs events $env:PROOF_CONTRACT_ID $env:PROOF_EVENT_TX $env:PROOF_BURNER_ADDRESS",
+        "expect": "pickups"
+      },
+      "commit": "Step 3: Record verified owned caption events",
+      "human_gate": true,
+      "gate_profile": "deploy",
+      "allow_empty": false,
+      "status": "gate_pending"
     }
   ]
 }

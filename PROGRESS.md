@@ -102,3 +102,10 @@ Canonical branch is `main`. Use the live build system at `5c8eb43` until the rul
 - **Files:** `docs/gates/2026-12-23-gate-ledger.md`, `PROGRESS.md`.
 - **Verified:** Testnet RPC returned a successful funding transaction `fa317ab9504e3c3f5463d2a8d5d26d356e479a8c4c0f1cb5d318808659ba8dd2` at ledger 6402402 and found the account at the recorded public address.
 - **Next:** Verify the project fixture Wasm and read-only proof command locally, then deploy on Testnet using the approved burner.
+
+## 2026-12-23 · Step 3 proof plan reviewed
+
+- **Completed:** Prepared and independently reviewed the scoped Testnet proof extension. The manifest keeps the verified private app tasks marked done and separately gates transaction execution.
+- **Files:** `docs/superpowers/plans/2026-12-23-testnet-proof.md`, `docs/superpowers/manifest.json`, `docs/gates/2026-12-23-gate-ledger.md`, `PROGRESS.md`.
+- **Verified:** The plan uses Stellar CLI 30.0.1 for the release Wasm, verifies the project signer and the receipt, and leaves deployment gated until the local checks pass.
+- **Next:** Execute task `matinee:5` locally. The approved transaction gates remain pending local green checks.
