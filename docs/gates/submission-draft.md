@@ -13,8 +13,12 @@
 
 TBD-post-build: public repository URL
 
-TBD-post-build: project-owned Stellar Testnet contract, deployment receipt and pickup event transaction
+### Project-owned Stellar Testnet evidence
 
-The project will verify that its own contract emits Blue shell, Amber coin and Green glass in Tide Room. The verification will check the successful transaction, emitting contract and both declared layouts through the shipped caption decoder.
+- Contract [`CC424HS4UY3Z4F5IEQLTJZNXGT5VNI22JNQX5SWEKUJPPMSKZ7733KFB`](https://lab.stellar.org/r/testnet/contract/CC424HS4UY3Z4F5IEQLTJZNXGT5VNI22JNQX5SWEKUJPPMSKZ7733KFB).
+- Successful creation [`9fd937de5d4776615e2ba94ea265203b9d68382497d404608093e009db77e26b`](https://stellar.expert/explorer/testnet/tx/9fd937de5d4776615e2ba94ea265203b9d68382497d404608093e009db77e26b) at ledger 6402497.
+- The project burner signed the creation transaction. RPC confirmed the contract's Wasm matched the reviewed build.
+
+TBD-post-build: successful Testnet invocation receipt and caption events
 
 The filing gate remains pending until the deployment, public repo and account approvals are available. [Official submission details](https://dorahacks.io/hackathon/stellar-hacks-full-orbit/detail)

@@ -116,3 +116,10 @@ Canonical branch is `main`. Use the live build system at `5c8eb43` until the rul
 - **Files:** `contracts/testnet-proof/`, `scripts/verify-testnet-proof.mjs`, recorded in source commit `15e881b66b63c2c95fd8603cd82fb1ef1ad072ef`.
 - **Verified:** One native Rust fixture test, release Wasm built by Stellar CLI 30.0.1, strict TypeScript, six app tests, Vite production and verifier syntax. Local Wasm SHA-256 is `9e14fa384ab02ca423512ce0e63c93d0ea189a6c206077135423006248f65731`. The CLI reported a Windows dependency-path remapping warning; cross-machine Wasm reproducibility is unverified.
 - **Next:** Run the named, approved deployment gate and independently verify creation, the project burner and the deployed Wasm.
+
+## 2026-12-23 · Step 3 owned Testnet deployment verified
+
+- **Completed:** Task `matinee:6`. Uploaded the locally verified Wasm and created the project contract on Stellar Testnet.
+- **Verified:** [Contract](https://lab.stellar.org/r/testnet/contract/CC424HS4UY3Z4F5IEQLTJZNXGT5VNI22JNQX5SWEKUJPPMSKZ7733KFB) and [creation transaction](https://stellar.expert/explorer/testnet/tx/9fd937de5d4776615e2ba94ea265203b9d68382497d404608093e009db77e26b) at ledger 6402497. RPC verified the signer, returned contract address and the deployed Wasm digest.
+- **Files:** `docs/gates/2026-12-23-gate-ledger.md`, `docs/gates/submission-draft.md`, `docs/superpowers/manifest.json`, `PROGRESS.md`.
+- **Next:** Invoke `play` once under the named approval, verify both event layouts via the shipped decoder, and push the verified proof.
