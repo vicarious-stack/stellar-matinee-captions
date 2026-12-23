@@ -130,3 +130,10 @@ Canonical branch is `main`. Use the live build system at `5c8eb43` until the rul
 - **Verified:** [Pickup transaction](https://stellar.expert/explorer/testnet/tx/a6778fc3ed36ca5f3c2e0d78b4ffb9867d42cc95cb3d7ba3412d393908947411) succeeded at ledger 6402512. Testnet RPC verified the Matinee signer and emitting contract. The shipped decoder returned Blue shell, Amber coin and Green glass in Tide Room. The CLI's event formatter panicked after send; the independent RPC and decoder check passed, and the invocation wasn't retried.
 - **Files:** `docs/gates/testnet-proof.json`, `docs/gates/2026-12-23-gate-ledger.md`, `docs/gates/submission-draft.md`, `docs/superpowers/manifest.json`, `README.md`, `PROGRESS.md`.
 - **Next:** Step 3 proof and the private draft are complete. The owner holds the visibility change and organizer filing.
+
+## 2026-12-23 · Step 3 private draft replay checked
+
+- **Completed:** Added a read-only replay command to the submission draft and verified it against Testnet RPC and the committed proof archive.
+- **Files:** `docs/gates/submission-draft.md`, `PROGRESS.md`.
+- **Verified:** The command recovered the same successful transaction and decoded the three pickups using the shipped decoder.
+- **Next:** The proof is complete. Public repository visibility and organizer filing remain on hold at the owner's direction.

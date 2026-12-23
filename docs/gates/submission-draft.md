@@ -4,7 +4,7 @@
 | --- | --- |
 | Project | Matinee Captions |
 | One-line summary | Declared Stellar event layouts drive accessible captions for museum-game pickups. |
-| Description | Visitors can read the object their avatar picked up and the room where it happened. The demonstrator decodes base64 ScVal fields from two declared layouts and displays the result in a keyboard-operable caption panel. The private demo uses synthetic game events. |
+| Description | Visitors can read the object their avatar picked up and the room where it happened. The demonstrator decodes base64 ScVal fields from two declared layouts and displays the result in a keyboard-operable caption panel. The local demo uses synthetic game events. The Matinee Testnet contract emits all three pickups for receipt verification. |
 | Event and track | Stellar Hacks Full Orbit, open pool |
 | Stack | Stellar JavaScript SDK 17.4.0, strict TypeScript, Vite, Node and native browser DOM |
 | Team and contribution | Project owner, with AI-assisted architecture and implementation. The authorized entrant confirms their platform team details at filing. |
@@ -19,5 +19,13 @@ TBD-post-build: public repository URL
 - Successful creation [`9fd937de5d4776615e2ba94ea265203b9d68382497d404608093e009db77e26b`](https://stellar.expert/explorer/testnet/tx/9fd937de5d4776615e2ba94ea265203b9d68382497d404608093e009db77e26b) at ledger 6402497.
 - The project burner signed the creation transaction. RPC confirmed the contract's Wasm matched the reviewed build.
 - Successful pickup invocation [`a6778fc3ed36ca5f3c2e0d78b4ffb9867d42cc95cb3d7ba3412d393908947411`](https://stellar.expert/explorer/testnet/tx/a6778fc3ed36ca5f3c2e0d78b4ffb9867d42cc95cb3d7ba3412d393908947411) at ledger 6402512. The app decoder verified Blue shell, Amber coin and Green glass in Tide Room across both declared layouts. The [verification record](testnet-proof.json) retains the receipts and raw event XDR.
+
+### Replay the Testnet check
+
+Run from the repository root using Node 24 after `npm ci`. The command reads public data through Stellar RPC and needs no wallet. Testnet resets and RPC history retention can limit later replay. The recorded proof remains in this repository. [Stellar RPC retention](https://developers.stellar.org/docs/data/apis/rpc/api-reference/methods/getTransaction)
+
+```sh
+node scripts/verify-testnet-proof.mjs events CC424HS4UY3Z4F5IEQLTJZNXGT5VNI22JNQX5SWEKUJPPMSKZ7733KFB a6778fc3ed36ca5f3c2e0d78b4ffb9867d42cc95cb3d7ba3412d393908947411 GCQ7W63ENVRWQRSJWLOXFFGOERWLA3LFRZE2FGNJML5LVOJQ6T2VMOZZ
+```
 
 Filing is held by the owner. A public repository URL and license are pending the release decision. [Official submission details](https://dorahacks.io/hackathon/stellar-hacks-full-orbit/detail)
