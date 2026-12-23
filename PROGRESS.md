@@ -137,3 +137,9 @@ Canonical branch is `main`. Use the live build system at `5c8eb43` until the rul
 - **Files:** `docs/gates/submission-draft.md`, `PROGRESS.md`.
 - **Verified:** The command recovered the same successful transaction and decoded the three pickups using the shipped decoder.
 - **Next:** The proof is complete. Public repository visibility and organizer filing remain on hold at the owner's direction.
+
+## 2026-12-23 · Final gates approved for publication and form preparation
+
+- **Completed:** Reopened gates 5 and 6 under the owner’s explicit direction. The owner reserved final Submit.
+- **Verified:** Active GitHub account `vicarious-stack` has ADMIN on the private repository. A history and filename scan returned no matches for common credential types. No remote Actions runs, issues or pull requests were listed. The official event page requires publicly readable source and showed a signed-out DoraHacks browser.
+- **Next:** Publish the repository, verify anonymous access, and resolve its public link in the README and submission draft. Then prepare the organizer form after sign-in under the owner-authorized DoraHacks profile. The owner has not selected a source license.
