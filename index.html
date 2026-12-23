@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A silent museum-game caption demo built on Stellar event data.">
+    <title>Matinee Captions</title>
+    <link rel="stylesheet" href="/src/style.css">
+  </head>
+  <body>
+    <main aria-labelledby="title">
+      <header>
+        <h1 id="title">Matinee Captions</h1>
+        <p>Read what your visitor picked up and where it happened.</p>
+      </header>
+      <section aria-labelledby="caption-heading">
+        <h2 id="caption-heading">Pickup caption</h2>
+        <p id="caption" role="status" aria-live="polite" aria-atomic="true">Start the demo to show a pickup caption.</p>
+        <p id="position">Event 0 of 4</p>
+        <div class="controls">
+          <button id="next" type="button">Next event</button>
+          <button id="reset" type="button">Reset</button>
+        </div>
+      </section>
+      <p class="disclosure">Demo uses synthetic museum-game events encoded as Stellar XDR.</p>
+      <noscript><p>This demo needs JavaScript to decode events.</p></noscript>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
