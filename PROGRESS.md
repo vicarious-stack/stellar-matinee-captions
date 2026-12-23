@@ -56,3 +56,9 @@ Canonical branch is `main`. Use the live build system at `5c8eb43` until the rul
 - **Changed:** pinned npm project, lockfile, strict TypeScript config, declared-field decoder and decoder tests.
 - **Verified:** executor reproduced the missing-decoder failure, then passed the five tests. Orchestrator reran `npm.cmd run check` and independently verified type-check, # pass 5 and the exact file scope. Fresh executor inherited the session settings.
 - **Next:** Task `matinee:2` implements and builds the caption panel and sample sequence.
+
+## 2026-12-23 · Task matinee:2 complete
+
+- **Changed:** the keyboard-operable player, responsive caption panel, two-layout sample sequence and sequence test.
+- **Verified:** the new sample test first failed on the missing module. Orchestrator independently reran type-check, all six tests and the Vite production build. File scope matched the plan. Fresh executor inherited the session settings.
+- **Next:** Task `matinee:3` writes the judge-facing README and passes the locked schema check.
