@@ -50,3 +50,9 @@ Canonical branch is `main`. Use the live build system at `5c8eb43` until the rul
 - **Changed:** approved design, executable plan, manifest, stack tollgate, submission draft and runsheet.
 - **Verified:** independent written-spec and revised-plan reviews approved. Projected manifest matches the four exact task blocks, includes a valid dependency graph and has no unmatched required signatures. Node, package versions and installed Chrome passed readiness checks. Review confirmed that the four private tasks require no live deploy, key or funds gate.
 - **Next:** Orchestrate task `matinee:1` from the pushed plan. Scope-check and rerun every gate before pushing each task. Testnet deployment and public filing remain pending.
+
+## 2026-12-23 · Task matinee:1 complete
+
+- **Changed:** pinned npm project, lockfile, strict TypeScript config, declared-field decoder and decoder tests.
+- **Verified:** executor reproduced the missing-decoder failure, then passed the five tests. Orchestrator reran `npm.cmd run check` and independently verified type-check, # pass 5 and the exact file scope. Fresh executor inherited the session settings.
+- **Next:** Task `matinee:2` implements and builds the caption panel and sample sequence.
